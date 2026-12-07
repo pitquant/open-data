@@ -1,0 +1,9 @@
+year,urbanization_rate_pct,urban_population_100m,source_id,source_url,notes
+1978,17.92,1.72,SRC-001,https://www.stats.gov.cn/sj/ndsj/,改革开放元年常住人口城镇化率
+1990,26.41,3.02,SRC-001,https://www.stats.gov.cn/sj/ndsj/,1990年末基准
+2000,36.22,,SRC-001,https://www.stats.gov.cn/sj/ndsj/,第五次人口普查衔接口径
+2010,49.95,,SRC-001,https://www.stats.gov.cn/sj/ndsj/,接近50%临界点
+2013,53.73,,SRC-001,https://www.stats.gov.cn/sj/ndsj/,首次超过世界平均水平
+2023,66.16,,SRC-001,https://www.stats.gov.cn/sj/ndsj/,提前完成十四五65%目标
+2024,67.00,9.44,SRC-001,https://www.stats.gov.cn/sj/ndsj/,国家统计局2024年末数据
+2025,67.89,9.54,SRC-001,https://www.stats.gov.cn/sj/ndsj/,2025年末城镇常住人口95380万人

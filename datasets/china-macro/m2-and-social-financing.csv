@@ -1,0 +1,9 @@
+year,m2_trillion_cny,social_financing_stock_trillion_cny,source_id,source_url,notes
+1990,1.53,,SRC-001,https://www.stats.gov.cn/sj/ndsj/,历史基准节点（1990年末广义货币余额约1.53万亿元）
+1995,6.07,,SRC-001,https://www.stats.gov.cn/sj/ndsj/,中国人民银行历史口径
+2000,13.46,,SRC-001,https://www.stats.gov.cn/sj/ndsj/,中国人民银行历史口径（待逐年精核）
+2021,234.26,,SRC-006,https://www.pbc.gov.cn/diaochatongjisi/116219/116225/2026011515015720511/index.html,历史参照
+2022,261.58,,SRC-006,https://www.pbc.gov.cn/diaochatongjisi/116219/116225/2026011515015720511/index.html,历史参照
+2023,287.34,,SRC-006,https://www.pbc.gov.cn/diaochatongjisi/116219/116225/2026011515015720511/index.html,历史参照
+2024,306.91,,SRC-006,https://www.pbc.gov.cn/diaochatongjisi/116219/116225/2026011515015720511/index.html,2024年末余额
+2025,340.29,442.12,SRC-008,https://news.cctv.com/2026/01/15/ARTI1Aq2q4dRy424tBpO7rRe260115.shtml,2025年末央行公布：M2 340.29万亿(+8.5%)，社融存量442.12万亿(+8.3%)

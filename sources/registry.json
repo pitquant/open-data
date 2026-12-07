@@ -1,0 +1,96 @@
+{
+  "schema_version": "0.1.0",
+  "updated_at": "2026-12-08",
+  "sources": [
+    {
+      "id": "SRC-001",
+      "category": "china-macro",
+      "title": "中国统计年鉴官方入口",
+      "publisher": "国家统计局",
+      "published_date": "ongoing",
+      "url": "https://www.stats.gov.cn/sj/ndsj/",
+      "retrieved_date": "2026-12-08",
+      "status": "verified"
+    },
+    {
+      "id": "SRC-002",
+      "category": "china-macro",
+      "title": "国家统计局关于2024年国内生产总值最终核实的公告",
+      "publisher": "国家统计局",
+      "published_date": "2025-12-26",
+      "url": "https://www.stats.gov.cn/sj/zxfb/202512/t20251226_1962144.html",
+      "retrieved_date": "2026-12-08",
+      "status": "verified"
+    },
+    {
+      "id": "SRC-003",
+      "category": "china-macro",
+      "title": "新中国75年经济社会发展成就系列报告之一",
+      "publisher": "国家统计局",
+      "published_date": "2024-09-09",
+      "url": "https://www.stats.gov.cn/sj/sjjd/202409/t20240909_1956313.html",
+      "retrieved_date": "2026-12-08",
+      "status": "verified"
+    },
+    {
+      "id": "SRC-005",
+      "category": "china-macro",
+      "title": "国内生产总值(GDP) 2006-2025",
+      "publisher": "商务部公共商务信息服务（来源：国家统计局）",
+      "published_date": "2026-01",
+      "url": "https://data.mofcom.gov.cn/zhtj/gdp.shtml",
+      "retrieved_date": "2026-12-08",
+      "status": "verified"
+    },
+    {
+      "id": "SRC-006",
+      "category": "china-monetary",
+      "title": "2025年金融统计数据报告",
+      "publisher": "中国人民银行调查统计司",
+      "published_date": "2026-01-15",
+      "url": "https://www.pbc.gov.cn/diaochatongjisi/116219/116225/2026011515015720511/index.html",
+      "retrieved_date": "2026-12-08",
+      "status": "verified"
+    },
+    {
+      "id": "SRC-008",
+      "category": "china-monetary",
+      "title": "2025年我国社融规模增量超35万亿元（含M2余额340.29万亿元）",
+      "publisher": "央视网（转引中国人民银行）",
+      "published_date": "2026-01-15",
+      "url": "https://news.cctv.com/2026/01/15/ARTI1Aq2q4dRy424tBpO7rRe260115.shtml",
+      "retrieved_date": "2026-12-08",
+      "status": "verified"
+    },
+    {
+      "id": "SRC-009",
+      "category": "policy",
+      "title": "国务院关于进一步深化城镇住房制度改革加快住房建设的通知（国发〔1998〕23号）",
+      "publisher": "国务院（北京市人民政府政务公开转载）",
+      "published_date": "1998-07-03",
+      "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/201309/t20130924_776668.html",
+      "retrieved_date": "2026-12-08",
+      "status": "verified"
+    },
+    {
+      "id": "SRC-010",
+      "category": "policy",
+      "title": "关于进一步减轻义务教育阶段学生作业负担和校外培训负担的意见",
+      "publisher": "中共中央办公厅、国务院办公厅（中国政府网）",
+      "published_date": "2021-07-24",
+      "url": "https://www.gov.cn/zhengce/2021-07/24/content_5627132.htm",
+      "retrieved_date": "2026-12-08",
+      "status": "verified"
+    },
+    {
+      "id": "SRC-012",
+      "category": "global-history",
+      "title": "戦後韓国における高度成長の起動と展開 ―「漢江の奇跡」― (RIETI DP 16-J-020)",
+      "publisher": "日本经济产业研究所 (RIETI)",
+      "published_date": "2016-03-16",
+      "url": "https://www.rieti.go.jp/jp/publications/dp/16j020.pdf",
+      "retrieved_date": "2026-12-08",
+      "status": "verified"
+    }
+  ]
+}
